@@ -1,0 +1,14 @@
+{
+  "out": "C:\\Users\\Dell\\Desktop\\x_hashtag_tool\\x_hashtag_tool\\output",
+  "tpl": "C:\\Users\\Dell\\Desktop\\x_hashtag_tool\\x_hashtag_tool\\template.docx",
+  "browser": "chromium",
+  "proxy": "",
+  "mode": "Top",
+  "max": 100,
+  "delay": 10.0,
+  "imgw": 1.9,
+  "headless": false,
+  "strict": true,
+  "unique": true,
+  "text": false
+}
